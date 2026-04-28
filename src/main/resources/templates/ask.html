@@ -1,10 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Q&A</title>
 </head>
 <body>
-$END$
+<h1>Q&A with Gemini</h1>
+<form method="post" th:action="@{/ask}">
+    <p>
+        <label>Ask your question:</label>
+        <input type="text" name="question" required>
+    </p>
+    <button type="submit">Send</button>
+</form>
+<br/>
+
+<a th:href="@{/}">See all Q&As</a>
 </body>
 </html>
